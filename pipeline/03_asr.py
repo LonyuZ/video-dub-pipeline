@@ -1,5 +1,6 @@
 import json
 import os
+import re
 import sys
 import time
 
@@ -21,6 +22,75 @@ def decode_16k(path):
         check=True,
     )
     return np.frombuffer(r.stdout, dtype=np.int16).astype(np.float32) / 32768.0
+
+
+def _loop_start(ws):
+    """返回首个连续重复 n-gram（重复>=3次）的起点下标；无重复返回 -1。"""
+    toks = [w.lower().strip(".,!?;:") for w in ws]
+    n_all = len(toks)
+    for n in range(1, 6):
+        i = 0
+        while i + 3 * n <= n_all:
+            g = toks[i:i + n]
+            if g and all(g):
+                c = 1
+                while toks[i + c * n:i + (c + 1) * n] == g:
+                    c += 1
+                if c >= 3:
+                    return i, c, n, n_all
+            i += 1
+    return -1, 0, 0, n_all
+
+
+def _junk(ws):
+    for w in ws:
+        t = w["w"].strip()
+        if len(t) >= 12 and len(set(t.lower())) <= 3:
+            return True
+    return False
+
+
+def clean_words(words):
+    """去掉 Whisper 静音段幻觉：单字符刷屏、连续重复 n-gram 循环。返回 (保留的词, 是否整段丢弃)。"""
+    if not words:
+        return words, False
+    if _junk(words):
+        return [], True
+    ws = [w["w"] for w in words]
+    i, c, n, total = _loop_start(ws)
+    if i < 0:
+        return words, False
+    # 真人口语也会连说两三次(many, many, many / up, up, up)，只有长循环或占比过半才算幻觉
+    if c < 4 and (c * n) / max(total, 1) < 0.5:
+        return words, False
+    if i <= total * 0.4:
+        return [], True
+    return words[:i], False
+
+
+def dedupe_segments(segs):
+    """跨段幻觉：连续>=3段内容相同/近似（Whisper 在静音或音乐段循环同一句）整串删掉。"""
+    def norm(t):
+        return " ".join(re.sub(r"[^a-z0-9 ]", " ", t.lower()).split())
+
+    out, i, dropped = [], 0, 0
+    while i < len(segs):
+        base = norm(segs[i]["text"])
+        j = i + 1
+        if len(base) >= 12:
+            while j < len(segs) and norm(segs[j]["text"]) == base:
+                j += 1
+        run = j - i
+        if run >= 3:
+            dropped += run
+            print(f"[drop-repeat-run] {segs[i]['start']:.1f}-{segs[j-1]['end']:.1f}s x{run}: {segs[i]['text'][:60]}", flush=True)
+            i = j
+            continue
+        out.append(segs[i])
+        i += 1
+    for k, sg in enumerate(out):
+        sg["i"] = k
+    return out, dropped
 
 
 def transcribe(job):
@@ -62,7 +132,21 @@ def transcribe(job):
             {"w": w["word"], "s": round(float(w["start"]), 3), "e": round(float(w["end"]), 3)}
             for w in (s.get("words") or [])
         ]
-        segs.append({"i": len(segs), "start": round(float(s["start"]), 3), "end": round(float(s["end"]), 3), "text": text, "words": words})
+        kept, drop = clean_words(words)
+        if drop:
+            print(f"[drop-hallucination] {float(s['start']):.1f}s: {text[:70]}", flush=True)
+            continue
+        if len(kept) < len(words):
+            words = kept
+            text = "".join(w["w"] for w in words).strip()
+            print(f"[trim-hallucination] {float(s['start']):.1f}s -> {text[:70]}", flush=True)
+        if not text:
+            continue
+        end = words[-1]["e"] if words else round(float(s["end"]), 3)
+        segs.append({"i": len(segs), "start": round(float(s["start"]), 3), "end": round(end, 3), "text": text, "words": words})
+    segs, n_drop = dedupe_segments(segs)
+    if n_drop:
+        print(f"[ok] dropped {n_drop} repeated segs", flush=True)
     data = {"language": res.get("language"), "duration": ffprobe_duration(d / "source.mp4"), "segments": segs}
     out.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
     print(f"[ok] asr {len(segs)} segs lang={data['language']} in {time.time()-t0:.1f}s")
