@@ -2,6 +2,21 @@
 
 目标：读 Google 表格里的 9 条视频链接，逐条下载、转写、翻成中文、合成中文配音、烧中英字幕，输出 mp4 到 `out/`。
 
+适用环境：Meta Muse 的 Secure VM（Ubuntu Linux x86_64，2 vCPU / ~7.7GB RAM / 100GB 磁盘）。Muse 没有 SSH 入口，所有操作在它自己的云电脑里通过对话完成；把下面「给 Muse 的开场指令」整段贴进 Muse 对话即可。
+
+## 给 Muse 的开场指令
+
+```
+在你这台 Linux 云电脑里执行以下任务，全程不要问我要不要继续，遇到小错自己修，最后汇报每条视频的状态和 out/ 里的成品路径。
+1. git clone https://github.com/LonyuZ/video-dub-pipeline.git 视频搬运 && cd 视频搬运
+2. 翻译用 DeepSeek API，key 是我下面给你的（或我写进 .env）。把它 export DEEPSEEK_API_KEY=... 或写进项目根目录 .env（一行 DEEPSEEK_API_KEY=sk-...）。
+3. bash setup_muse.sh
+4. bash run_muse.sh --idx 2   （先单条验证，约 5 分钟）
+5. 成功后 bash run_muse.sh --all   （9 条，约 1.5–2 小时；中途断了重跑同一命令会断点续跑）
+6. 汇报：每条 out/*.mp4 的时长、大小；失败条目贴最后 30 行日志。
+注意：这台机器只有 7.7GB 内存，不要并行跑多条，串行即可。
+```
+
 ## 获取代码
 
 项目在 GitHub：https://github.com/LonyuZ/video-dub-pipeline
@@ -17,9 +32,11 @@ cd 视频搬运
    ```bash
    bash setup_muse.sh
    ```
-2. 设置翻译 API key（DeepSeek，OpenAI 兼容接口）：
+2. 设置翻译 API key（DeepSeek，OpenAI 兼容接口），二选一：
    ```bash
    export DEEPSEEK_API_KEY=sk-xxx
+   # 或写进项目根目录 .env（已 gitignore）
+   echo 'DEEPSEEK_API_KEY=sk-xxx' > .env
    ```
 3. 先单条验证（第 2 条，已跑通过）：
    ```bash

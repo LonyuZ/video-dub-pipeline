@@ -1,0 +1,809 @@
+1
+00:00:00,000 --> 00:00:03,453
+OpenAI 在12月11日推出了GPT 6.3 Astra，
+OpenAI launched GPT 6.3 Astra on December 11th with this film, and
+
+2
+00:00:04,280 --> 00:00:05,179
+伴随着这部影片，
+it pulled over 18
+
+3
+00:00:05,260 --> 00:00:07,162
+两天内观看量突破1800万。
+million views in just two days.
+
+4
+00:00:07,420 --> 00:00:09,694
+它不是用Sora或任何视频生成器制作的。
+It was not made with Sora or any video generator.
+
+5
+00:00:10,120 --> 00:00:13,142
+该模型自行编写纯代码来构建并渲染整个内容。
+The model wrote pure code to build and render the whole thing itself.
+
+6
+00:00:13,260 --> 00:00:15,871
+而且这可不只是十亿美元级的实验室才拿得出这种数据。
+And it's not just billion-dollar labs pulling these numbers.
+
+7
+00:00:15,920 --> 00:00:18,309
+现在，X和YouTube上的小号账号，
+Right now, tiny accounts on X and YouTube with around 2,000
+
+8
+00:00:18,840 --> 00:00:21,523
+粉丝量约2000，仅靠纯代码撰写的视频，
+followers are getting hundreds of thousands and even millions
+
+9
+00:00:21,740 --> 00:00:23,958
+就能获得数十万甚至上百万的播放量。
+of views from videos written purely in code.
+
+10
+00:00:24,200 --> 00:00:27,905
+于是我翻看了数百个爆火帖子、GitHub项目和小型频道，
+So I went through hundreds of viral posts, GitHub repos, and small channels to
+
+11
+00:00:28,340 --> 00:00:30,646
+找到了最疯狂的纯代码AI视频，
+find the wildest code-only AI videos, why
+
+12
+00:00:30,720 --> 00:00:35,162
+探究了为何这些小号账号会突然爆红，以及哪些爆火片段背后藏着陷阱，
+tiny accounts are blowing up with them, and which viral clips are hiding a catch, including one famous
+
+13
+00:00:35,680 --> 00:00:37,550
+比如一个著名的纯代码动漫短片，
+pure code anime short that was actually hiding
+
+14
+00:00:37,800 --> 00:00:39,889
+实际上文件里藏着一个48兆的视频。
+a 48 megabyte video inside the file.
+
+15
+00:00:40,560 --> 00:00:43,093
+我们先来看看为什么代码现在正在超越视频生成工具，
+Let's start with why code is suddenly beating video
+
+16
+00:00:43,140 --> 00:00:44,496
+在社交平台上大放异彩。
+generators on social feeds.
+
+17
+00:00:44,540 --> 00:00:48,314
+像 Sora 或 Seedance 这样的像素生成器会从头开始猜测每一帧，
+A pixel generator like Sora or Seedance guesses every frame from scratch, so faces
+
+18
+00:00:48,920 --> 00:00:50,750
+因此人脸会变形，文字会乱序，
+morph, text scrambles, and
+
+19
+00:00:50,790 --> 00:00:53,793
+你无法编辑任何一个细节而不需要重新生成整个画面。
+you can't edit a single detail without re-rolling the whole shot.
+
+20
+00:00:53,833 --> 00:00:57,695
+当AI编写代码时，它会构建实际的场景、摄像机、字体设计，
+When an AI writes code instead, it builds the actual scene, the camera, the typography, and
+
+21
+00:00:58,840 --> 00:00:59,452
+甚至音乐，
+even the music, so
+
+22
+00:00:59,840 --> 00:01:01,832
+因此每一帧都清晰且可重复。
+every frame is sharp and repeatable.
+
+23
+00:01:01,880 --> 00:01:02,449
+正是这样，
+That's how OpenAI's launch
+
+24
+00:01:03,040 --> 00:01:05,302
+OpenAI的启动影片在X上获得了1800万次观看，
+film rocked up 18 million views on
+
+25
+00:01:05,342 --> 00:01:07,840
+两天内YouTube上的观看量也突破了100万。
+X and over a million more on YouTube in two days.
+
+26
+00:01:07,880 --> 00:01:10,788
+一位OpenAI工程师使用Python进行界面图形处理，
+One OpenAI engineer ran almost the entire first cut out of
+
+27
+00:01:10,828 --> 00:01:12,711
+用Blender脚本构建3D世界，
+a single codex thread, using Python for
+
+28
+00:01:12,751 --> 00:01:15,236
+几乎完成了单个codex线程的首个剪辑版本。
+the interface graphics and Blender scripts for the 3D worlds.
+
+29
+00:01:15,276 --> 00:01:15,723
+同一天，
+That same day, Peter
+
+30
+00:01:15,900 --> 00:01:17,237
+Peter Gossef 发布了这段视频：
+Gossef posted this clip of
+
+31
+00:01:17,300 --> 00:01:22,197
+Apple 的 Craig Federighi 跳跃穿过由 Astra 用纯 C++ 代码重建的 Apple Park，
+Apple's Craig Federighi leaping through Apple Park, rebuilt by Astra in pure C++ code, and it passed
+
+32
+00:01:22,680 --> 00:01:23,931
+视频播放量突破五十万。
+half a million views.
+
+33
+00:01:23,980 --> 00:01:25,762
+当有人在评论里质疑时，他开玩笑回应说：
+When someone in the replies questioned it, he joked
+
+34
+00:01:25,820 --> 00:01:27,199
+“你抓到我了，这是假的。
+back, you got me, it's fake.
+
+35
+00:01:27,400 --> 00:01:28,858
+这段C++是我亲手写的。
+I wrote this C++ by hand.
+
+36
+00:01:28,920 --> 00:01:30,349
+那根本不是一次偶然的尝试。
+And that wasn't even a one-off stunt.
+
+37
+00:01:30,580 --> 00:01:33,605
+彼得开源了一个名为C++ 3D Styles的完整库，
+Peter open sourced an entire library called C++ 3D Styles with 630
+
+38
+00:01:35,200 --> 00:01:38,056
+包含630种动画风格和15部完整短片，
+animation looks and 15 full short films, totaling
+
+39
+00:01:38,120 --> 00:01:40,344
+总计超过23分钟的纯C++电影。
+over 23 minutes of pure C++ cinema.
+
+40
+00:01:40,960 --> 00:01:43,429
+一部电影描绘了一只黑狗追逐一个红球，
+One film follows a black dog chasing a red ball right out
+
+41
+00:01:43,700 --> 00:01:46,300
+从一幅古典油画中冲出，跃入中世纪挂毯，
+of a classical oil painting and into a medieval tapestry, all
+
+42
+00:01:46,700 --> 00:01:48,164
+全程由代码直接渲染。
+rendered directly by code.
+
+43
+00:01:48,360 --> 00:01:50,860
+另一部讲述一位指挥家努力让乐团保持统一，
+Another follows a conductor trying to hold an orchestra together while someone
+
+44
+00:01:51,380 --> 00:01:53,478
+而人群中有人正拆开一包吵闹的糖果，
+in the crowd unwraps a loud candy, with the
+
+45
+00:01:53,800 --> 00:01:55,354
+乐谱则由同一软件生成。
+score synthesized in the same program.
+
+46
+00:01:55,780 --> 00:01:58,842
+因为整个镜头都存在于代码中，你只需调整一个时间数值，
+Because the whole shot lives in code, you can tweak one timing number and
+
+47
+00:01:58,900 --> 00:02:01,947
+就能重新渲染完全相同的镜头运动，且不丢失原有风格。
+re-render the exact camera move without losing the character.
+
+48
+00:02:02,000 --> 00:02:03,060
+接着是零资产短片，
+Then came the zero-asset
+
+49
+00:02:03,520 --> 00:02:07,596
+其中没有任何一张图片、3D模型或音频文件存在于任何磁盘中。
+short films, where not a single image, 3D model, or audio file exists anywhere on disc.
+
+50
+00:02:08,780 --> 00:02:09,541
+11月30日，
+On November 30th, a
+
+51
+00:02:09,900 --> 00:02:14,243
+一位仅有1700名粉丝的创作者使用名为Make the Film的免费57行技能，
+builder with only 1,700 followers posted a 32-second film made by Claude Fable
+
+52
+00:02:14,400 --> 00:02:17,057
+由Claude Fable 5.2制作了一段32秒的影片。
+5.2 using a free 57-line skill called Make the Film.
+
+53
+00:02:18,100 --> 00:02:22,643
+它从Sumi Inc直接跳转到16位像素艺术、3D体素、黏土动画、峡谷瀑布，
+It jumps from Sumi Inc to 16-bit pixel art, 3D voxels, claymation, a canyon
+
+54
+00:02:22,700 --> 00:02:23,571
+以及一条金色龙，
+waterfall, and a golden
+
+55
+00:02:24,020 --> 00:02:26,613
+全程零视频模型、零Blender、零Remotion。
+dragon with zero video models, zero blender, and zero remotion.
+
+56
+00:02:27,900 --> 00:02:30,118
+连配乐也完全是用代码从零合成的。
+Even the soundtrack was synthesized from scratch in code.
+
+57
+00:02:34,040 --> 00:02:36,041
+这个小账号吸引了接近5万次观看，
+That tiny account pulled almost 50
+
+58
+00:02:36,180 --> 00:02:38,473
+仓库也超过了800颗GitHub星标。
+,000 views, and the repo passed 800 GitHub stars.
+
+59
+00:02:39,080 --> 00:02:41,252
+它旁边是 Ani Doodle，一个开源工具，
+Right beside it is Ani Doodle, an open-source skill with over 3,000
+
+60
+00:02:42,660 --> 00:02:48,309
+拥有超过3000颗星，其77秒启动影片逐笔绘制水彩气球、等距村庄和动态锦鲤，
+stars, whose 77-second launch film draws watercolor balloons, isometric villages, and animated koi fish, stroke
+
+61
+00:02:48,480 --> 00:02:49,491
+共32种风格，
+by stroke, and 32
+
+62
+00:02:49,540 --> 00:02:51,158
+每一声音效都已编码实现。
+styles, with every sound coded too.
+
+63
+00:02:51,720 --> 00:02:55,101
+Crimson Loom 将一场90秒的3D龙战打包进单个网页文件，
+And Crimson Loom packs a 90-second 3D dragon battle into a single web
+
+64
+00:02:56,080 --> 00:02:57,618
+纯用 three.js 实现，
+file using pure three.js,
+
+65
+00:02:57,740 --> 00:03:00,606
+实时以60帧每秒运行，并搭配合成音效。
+running live at 60 frames a second with synthesized sound.
+
+66
+00:03:00,880 --> 00:03:03,096
+现在看看 tiny X 账号上发生了什么，
+Now look at what's happening on tiny X accounts, because
+
+67
+00:03:03,480 --> 00:03:05,345
+因为异常比率简直不可思议。
+the outlier ratios are unreal.
+
+68
+00:03:05,420 --> 00:03:06,180
+12月11日，
+On December 11th, an
+
+69
+00:03:06,440 --> 00:03:12,923
+一位拥有少于2500名粉丝的OpenAI员工上传了Lionel Messi对阵埃及队的进球视频给GPT 6.3 Astra，
+OpenAI employee with under 2,500 followers fed GPT 6.3 Astra a clip of Lionel Messi's goal against Egypt, and got a full broadcast breakdown
+
+70
+00:03:14,380 --> 00:03:19,420
+30分钟内获得了包含球员追踪圈、箭头、旁白以及原创钢琴乐谱的完整赛事回放分析。
+in 30 minutes, complete with player tracking circles, arrows, voiceover, and an original piano score.
+
+71
+00:03:19,480 --> 00:03:22,880
+那条帖子播放量达到320万，点赞数接近1.9万。
+That post exploded to 3.2 million views, and almost 19,000 likes.
+
+72
+00:03:23,780 --> 00:03:24,333
+问题在于？
+The catch?
+
+73
+00:03:24,400 --> 00:03:26,102
+足球迷们在评论区疯狂留言，
+Football fans flooded the replies, with the
+
+74
+00:03:26,160 --> 00:03:27,894
+最高赞评论说内容完全说不通，
+top comment saying none of what it said made any
+
+75
+00:03:27,960 --> 00:03:30,892
+另一条则指出画出了从未发生过的进攻路线。
+sense, and another pointing out arrows drawn for runs that never happened.
+
+76
+00:03:31,220 --> 00:03:31,787
+十月时，
+Back in October, another
+
+77
+00:03:32,340 --> 00:03:33,808
+一个仅有2200名粉丝的极小账号，
+tiny account with just 2
+
+78
+00:03:33,848 --> 00:03:36,102
+用Claude Opus 5.5和Hyperframes，
+,200 followers rebuilt an 11-minute Kurzgesagt-style explainer
+
+79
+00:03:36,540 --> 00:03:39,872
+纯代码重建了一段11分钟的Kurzgesagt风格解说视频。
+in pure code using Claude Opus 5.5 and Hyperframes.
+
+80
+00:03:39,960 --> 00:03:42,824
+Kurzgesagt 制作一个视频耗时约1200小时，
+Kurzgesagt spends around 1,200 hours and 50 animators on a
+
+81
+00:03:43,100 --> 00:03:45,509
+动用了50名动画师，而这位创作者仅用2小时，
+video, while this builder claimed 2 hours and under
+
+82
+00:03:45,560 --> 00:03:48,294
+花费不足50美元，获得了36.6万次观看。
+$50, pulling 366,000 views.
+
+83
+00:03:48,340 --> 00:03:51,408
+回复立即回击，说那1200小时从来不在动画上，
+Replies immediately hit back, saying the animation was never where the 1,200 hours
+
+84
+00:03:51,740 --> 00:03:52,817
+那是研究和剧本的功夫。
+went, it's the research and the script.
+
+85
+00:03:53,220 --> 00:03:58,725
+即使早在九月份，一个仅有两千多粉丝的账号，发布了一段由单个Claude提示生成的40秒产品预告片，
+Even back in September, an account with under 2,000 followers posted a 40-second product showreel from one Claude prompt, wrote
+
+86
+00:03:58,980 --> 00:04:00,321
+写道“动效设计师已经凉了”，
+that motion designers are cooked, and
+
+87
+00:04:00,380 --> 00:04:01,802
+并获得了11.1万次观看。
+passed 111,000 views.
+
+88
+00:04:02,140 --> 00:04:05,016
+同样的爆炸现象正在小规模的YouTube频道上发生。
+And the exact same explosion is happening on small YouTube channels.
+
+89
+00:04:05,680 --> 00:04:07,903
+十月，一个名为DeFourf的小小频道，
+In October, a tiny channel called DeFourf, with just
+
+90
+00:04:08,120 --> 00:04:09,401
+拥有超过2000名订阅者，
+over 2,000 subscribers and a
+
+91
+00:04:09,740 --> 00:04:11,051
+平均观看量为1600次，
+median of 1,600 views,
+
+92
+00:04:11,100 --> 00:04:12,383
+上传了一段测试视频，
+uploaded one test, having
+
+93
+00:04:12,720 --> 00:04:18,662
+使用Claude Opus 5.5代码在每种设置下——从低到最高到超限——都生成了完全相同的说唱音乐视频。
+Claude Opus 5.5 code the exact same rap music video at every effort setting, from low to max and ultra code.
+
+94
+00:04:18,840 --> 00:04:20,883
+这个视频的观看量飙升到52.7万，
+That single video exploded to 527,000
+
+95
+00:04:21,820 --> 00:04:23,574
+是他平时频道观看量的300多倍。
+views, over 300 times his normal channel numbers.
+
+96
+00:04:24,760 --> 00:04:27,457
+Reach Mora，他的普通视频播放量约在1万次左右，
+Reach Mora, whose normal uploads sit around 10,000 views, tried
+
+97
+00:04:27,520 --> 00:04:30,503
+曾尝试仅用Claude Code技能制作一个爆款动画视频，
+making a viral animated video using only Claude Code skills with
+
+98
+00:04:30,560 --> 00:04:32,419
+且没有使用Blender和CapCut，
+no Blender and no CapCut, and jumped past
+
+99
+00:04:32,540 --> 00:04:34,064
+最终播放量突破110万次。
+1.1 million views.
+
+100
+00:04:34,120 --> 00:04:36,618
+The Wealthy AI 这个频道平均观看量为 645，
+The wealthy AI had a channel median of 645 views
+
+101
+00:04:37,000 --> 00:04:39,673
+通过 Code Bill 3D 动画突破了 20 万观看量。
+and hit 202,000 views with a Code Bill 3D animation.
+
+102
+00:04:40,040 --> 00:04:43,111
+一位拥有3000名订阅者、平均观看量不足500的日本创作者，
+And a Japanese creator with 3,000 subscribers and under 500
+
+103
+00:04:43,160 --> 00:04:44,811
+其视频观看量突然飙升至20万，
+median views jumped to 200,000
+
+104
+00:04:44,860 --> 00:04:47,999
+展示了完整的Opus 5.5和Remotion剪辑工作流，
+views, showing a full Opus 5.5 and Remotion editing workflow, over
+
+105
+00:04:48,080 --> 00:04:49,382
+观看量是常态的400倍以上。
+400 times normal.
+
+106
+00:04:49,440 --> 00:04:50,339
+即使在TikTok上，
+Even on TikTok, simple
+
+107
+00:04:50,700 --> 00:04:53,970
+简单的Claude Code动画短片也已突破150万到200万播放量。
+Claude Code animation clips are crossing 1.5 to 2 million views.
+
+108
+00:04:54,020 --> 00:04:57,676
+我翻看了数百个爆火帖子和小众频道，所以你不用费心去寻找，
+I dug through hundreds of viral posts and small channels so you don't have
+
+109
+00:04:57,720 --> 00:05:00,262
+如果你因此省下了一个周末，别忘了点个赞和订阅。
+to, so if that saved you a weekend, hit like and subscribe.
+
+110
+00:05:00,600 --> 00:05:04,107
+就当所有人都以为Pure Code意味着调用Blender或React时，
+And just when everyone thought Pure Code meant calling Blender or React, Alibaba
+
+111
+00:05:04,880 --> 00:05:06,781
+阿里巴巴在12月10日放出了一款更怪异的东西。
+dropped something weirder on December 10th.
+
+112
+00:05:06,840 --> 00:05:08,209
+它叫QNSVG，
+It's called QNSVG, and
+
+113
+00:05:08,600 --> 00:05:12,364
+发布后三天就获得了60万以上的浏览量和3000颗GitHub星标。
+its announcement hit over 600,000 views and 3,000 GitHub stars in 3 days.
+
+114
+00:05:13,220 --> 00:05:15,371
+不像生成像素或单独的音频轨道，
+Instead of generating pixels or separate audio tracks,
+
+115
+00:05:15,640 --> 00:05:17,822
+QNSVG将图像、动画、文字，
+QNSVG puts the image, the animation, the
+
+116
+00:05:17,880 --> 00:05:20,411
+甚至人类语音都整合进一个普通的矢量文件里。
+text, and even the human voice inside one plain vector file.
+
+117
+00:05:21,200 --> 00:05:24,280
+形状以向量路径的形式存在，运动以变换的形式存在，
+Shapes live as vector paths, motion lives as transforms, and sound
+
+118
+00:05:24,420 --> 00:05:25,901
+声音则以余弦系数形式存储，
+is stored as cosine math coefficients
+
+119
+00:05:26,080 --> 00:05:28,904
+由一个极小的浏览器脚本直接还原为实时音频。
+that a tiny browser script turns straight back into live audio.
+
+120
+00:05:29,040 --> 00:05:31,607
+这个带配音和字幕的片段，来自一个矢量文件。
+This entire clip with voice and subtitles came from one vector file.
+
+121
+00:05:35,920 --> 00:05:39,360
+大问题在于，目前它只是一篇研究论文，出现在演示画廊里，
+The big catch is that right now, it's only a research paper in a demo gallery,
+
+122
+00:05:39,440 --> 00:05:41,862
+还没有开源权重或公开工具让你能自己运行。
+with no open weights or public tool you can run yourself yet.
+
+123
+00:05:41,920 --> 00:05:42,910
+现在来说点现实的，
+Now for the reality check,
+
+124
+00:05:43,320 --> 00:05:45,905
+因为很多爆火的代码视频并不像标题里说的那样。
+because plenty of viral code videos aren't what the headlines claim.
+
+125
+00:05:46,520 --> 00:05:49,348
+首先，那个爆火的纯代码动漫短片《The Moss Keeper》，
+First, that viral Pure Code anime short called The Moss Keeper, social posts
+
+126
+00:05:50,620 --> 00:05:52,945
+社交帖子将其传播为一个文件的网络动画，
+spread it as a one-file web animation, and its
+
+127
+00:05:53,000 --> 00:05:55,407
+其GitHub仓库确实只包含一个索引文件。
+GitHub repo really does hold a single index file.
+
+128
+00:05:55,780 --> 00:05:57,377
+但这个文件有48兆字节，
+Except that file is 48
+
+129
+00:05:57,420 --> 00:05:59,877
+创作者自己的readme文件里明确解释了原因。
+megabytes, and the creator's own readme spells out why.
+
+130
+00:06:00,380 --> 00:06:03,285
+动画电影以base64视频文件的形式嵌入页面中，
+The animated film is embedded inside the page as a base64 video
+
+131
+00:06:03,840 --> 00:06:06,171
+仅在顶部添加了播放器和电影颗粒效果。
+file, with only the player and film grain coded on top.
+
+132
+00:06:06,840 --> 00:06:09,918
+第二，X平台上播放量最高的Opus 5.5视频，
+Second, the single most viewed Opus 5.5 video on X,
+
+133
+00:06:09,980 --> 00:06:12,637
+播放量超过2000万，还收到埃隆·马斯克的回复，
+with over 20 million views and replies from Elon Musk,
+
+134
+00:06:12,700 --> 00:06:13,624
+它也不是纯代码。
+wasn't Pure Code either.
+
+135
+00:06:13,960 --> 00:06:16,572
+发帖人明确写道，他把Opus交给了Midjourney，
+The poster openly wrote he gave Opus Mid Journey, a mood
+
+136
+00:06:16,640 --> 00:06:18,178
+配了一张情绪板，熬了整整12小时。
+board, and 12 hours overnight.
+
+137
+00:06:18,218 --> 00:06:21,211
+即使是OpenAI推出的拥有1800万观看量的首部电影，
+Even OpenAI's 18 million view launch film used 30
+
+138
+00:06:21,251 --> 00:06:23,189
+也用了5.5小时的3000万tokens，
+million tokens over 5.5 hours, and
+
+139
+00:06:23,660 --> 00:06:27,285
+而且那个音乐库里的汽车镜头还是OpenAI自己的创意团队做的。
+still used OpenAI's creative team for a car shot in their own music catalog.
+
+140
+00:06:27,340 --> 00:06:28,977
+而Tivarv发布了他的真实账单。
+And Tivarv published his real bill.
+
+141
+00:06:29,017 --> 00:06:33,108
+他的低投入音乐视频耗时42分钟，花费约3美元API 费用，
+His low-effort music video took 42 minutes and about $3 in API tokens, while
+
+142
+00:06:33,148 --> 00:06:36,451
+而全力运行则耗时近3小时，花费49美元。
+his max effort run took almost 3 hours and $49.
+
+143
+00:06:36,491 --> 00:06:39,165
+另一位开发者用纯 JavaScript 编写了一部人类历史，
+Another builder who coded a Pure JavaScript History of Humanity
+
+144
+00:06:39,205 --> 00:06:40,205
+耗时3小时，
+spent 3 hours and
+
+145
+00:06:40,260 --> 00:06:41,584
+大约花费了60美元的token费用。
+about $60 in tokens.
+
+146
+00:06:41,624 --> 00:06:43,891
+为什么小号的代码视频能吸引大量关注，
+So why are tiny accounts pulling massive numbers with code
+
+147
+00:06:44,660 --> 00:06:46,686
+而普通AI视频却无人问津？
+videos when regular AI clips get ignored?
+
+148
+00:06:47,080 --> 00:06:47,690
+三个原因。
+Three reasons.
+
+149
+00:06:48,000 --> 00:06:49,869
+每款支撑这些爆款的工具都是免费且开源的，
+Every tool behind these hits is free
+
+150
+00:06:49,909 --> 00:06:52,572
+由拥有超过10万颗GitHub星的hyperframes引领，
+and open source, led by hyperframes with over 100
+
+151
+00:06:52,780 --> 00:06:55,360
+搭配remotion技能、Ani Doodle和make-the-film。
+,000 GitHub stars, remotion skills, Ani Doodle, and make-the-film.
+
+152
+00:06:56,720 --> 00:06:58,445
+其次，代码视频自带钩子。
+Second, code videos have a built-in hook.
+
+153
+00:06:58,760 --> 00:07:00,740
+一个明确的挑战，一份真实的凭证，
+A clear challenge, a real receipt, and a
+
+154
+00:07:00,800 --> 00:07:02,567
+以及观众真正想尝试的技能文件。
+skill file viewers actually want to try.
+
+155
+00:07:03,040 --> 00:07:06,554
+第三，与像素生成器不同，你可以直接修改一行代码，
+And third, unlike pixel generators, you can edit one line of code instead of
+
+156
+00:07:06,740 --> 00:07:07,666
+而不是重新渲染。
+re-rolling another render.
+
+157
+00:07:08,020 --> 00:07:10,124
+那么，哪一方将赢得AI视频的未来？
+So which side wins the future of AI video?
+
+158
+00:07:10,180 --> 00:07:12,498
+像Sora和Seedance这样的像素生成器？
+Pixel generators like Sora and Seedance?
+
+159
+00:07:12,560 --> 00:07:14,489
+或者AI代理编写纯代码？
+Or AI agents writing pure code?
+
+160
+00:07:14,620 --> 00:07:15,071
+告诉我吧。
+Tell me in the comments.
+
+161
+00:07:15,600 --> 00:07:17,634
+想看看这些模型接下来会怎么写代码，
+And if you want to see what these models code next, subscribe
+
+162
+00:07:18,180 --> 00:07:20,404
+订阅并点赞，获取更多类似视频。
+and hit like for more videos like this.

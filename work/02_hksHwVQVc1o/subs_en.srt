@@ -1,0 +1,647 @@
+1
+00:00:00,000 --> 00:00:03,453
+OpenAI launched GPT 6.3 Astra on December 11th with this film, and
+
+2
+00:00:04,280 --> 00:00:05,179
+it pulled over 18
+
+3
+00:00:05,260 --> 00:00:07,162
+million views in just two days.
+
+4
+00:00:07,420 --> 00:00:09,694
+It was not made with Sora or any video generator.
+
+5
+00:00:10,120 --> 00:00:13,142
+The model wrote pure code to build and render the whole thing itself.
+
+6
+00:00:13,260 --> 00:00:15,871
+And it's not just billion-dollar labs pulling these numbers.
+
+7
+00:00:15,920 --> 00:00:18,309
+Right now, tiny accounts on X and YouTube with around 2,000
+
+8
+00:00:18,840 --> 00:00:21,523
+followers are getting hundreds of thousands and even millions
+
+9
+00:00:21,740 --> 00:00:23,958
+of views from videos written purely in code.
+
+10
+00:00:24,200 --> 00:00:27,905
+So I went through hundreds of viral posts, GitHub repos, and small channels to
+
+11
+00:00:28,340 --> 00:00:30,646
+find the wildest code-only AI videos, why
+
+12
+00:00:30,720 --> 00:00:35,162
+tiny accounts are blowing up with them, and which viral clips are hiding a catch, including one famous
+
+13
+00:00:35,680 --> 00:00:37,550
+pure code anime short that was actually hiding
+
+14
+00:00:37,800 --> 00:00:39,889
+a 48 megabyte video inside the file.
+
+15
+00:00:40,560 --> 00:00:43,093
+Let's start with why code is suddenly beating video
+
+16
+00:00:43,140 --> 00:00:44,496
+generators on social feeds.
+
+17
+00:00:44,540 --> 00:00:48,314
+A pixel generator like Sora or Seedance guesses every frame from scratch, so faces
+
+18
+00:00:48,920 --> 00:00:50,750
+morph, text scrambles, and
+
+19
+00:00:50,790 --> 00:00:53,793
+you can't edit a single detail without re-rolling the whole shot.
+
+20
+00:00:53,833 --> 00:00:57,695
+When an AI writes code instead, it builds the actual scene, the camera, the typography, and
+
+21
+00:00:58,840 --> 00:00:59,452
+even the music, so
+
+22
+00:00:59,840 --> 00:01:01,832
+every frame is sharp and repeatable.
+
+23
+00:01:01,880 --> 00:01:02,449
+That's how OpenAI's launch
+
+24
+00:01:03,040 --> 00:01:05,302
+film rocked up 18 million views on
+
+25
+00:01:05,342 --> 00:01:07,840
+X and over a million more on YouTube in two days.
+
+26
+00:01:07,880 --> 00:01:10,788
+One OpenAI engineer ran almost the entire first cut out of
+
+27
+00:01:10,828 --> 00:01:12,711
+a single codex thread, using Python for
+
+28
+00:01:12,751 --> 00:01:15,236
+the interface graphics and Blender scripts for the 3D worlds.
+
+29
+00:01:15,276 --> 00:01:15,723
+That same day, Peter
+
+30
+00:01:15,900 --> 00:01:17,237
+Gossef posted this clip of
+
+31
+00:01:17,300 --> 00:01:22,197
+Apple's Craig Federighi leaping through Apple Park, rebuilt by Astra in pure C++ code, and it passed
+
+32
+00:01:22,680 --> 00:01:23,931
+half a million views.
+
+33
+00:01:23,980 --> 00:01:25,762
+When someone in the replies questioned it, he joked
+
+34
+00:01:25,820 --> 00:01:27,199
+back, you got me, it's fake.
+
+35
+00:01:27,400 --> 00:01:28,858
+I wrote this C++ by hand.
+
+36
+00:01:28,920 --> 00:01:30,349
+And that wasn't even a one-off stunt.
+
+37
+00:01:30,580 --> 00:01:33,605
+Peter open sourced an entire library called C++ 3D Styles with 630
+
+38
+00:01:35,200 --> 00:01:38,056
+animation looks and 15 full short films, totaling
+
+39
+00:01:38,120 --> 00:01:40,344
+over 23 minutes of pure C++ cinema.
+
+40
+00:01:40,960 --> 00:01:43,429
+One film follows a black dog chasing a red ball right out
+
+41
+00:01:43,700 --> 00:01:46,300
+of a classical oil painting and into a medieval tapestry, all
+
+42
+00:01:46,700 --> 00:01:48,164
+rendered directly by code.
+
+43
+00:01:48,360 --> 00:01:50,860
+Another follows a conductor trying to hold an orchestra together while someone
+
+44
+00:01:51,380 --> 00:01:53,478
+in the crowd unwraps a loud candy, with the
+
+45
+00:01:53,800 --> 00:01:55,354
+score synthesized in the same program.
+
+46
+00:01:55,780 --> 00:01:58,842
+Because the whole shot lives in code, you can tweak one timing number and
+
+47
+00:01:58,900 --> 00:02:01,947
+re-render the exact camera move without losing the character.
+
+48
+00:02:02,000 --> 00:02:03,060
+Then came the zero-asset
+
+49
+00:02:03,520 --> 00:02:07,596
+short films, where not a single image, 3D model, or audio file exists anywhere on disc.
+
+50
+00:02:08,780 --> 00:02:09,541
+On November 30th, a
+
+51
+00:02:09,900 --> 00:02:14,243
+builder with only 1,700 followers posted a 32-second film made by Claude Fable
+
+52
+00:02:14,400 --> 00:02:17,057
+5.2 using a free 57-line skill called Make the Film.
+
+53
+00:02:18,100 --> 00:02:22,643
+It jumps from Sumi Inc to 16-bit pixel art, 3D voxels, claymation, a canyon
+
+54
+00:02:22,700 --> 00:02:23,571
+waterfall, and a golden
+
+55
+00:02:24,020 --> 00:02:26,613
+dragon with zero video models, zero blender, and zero remotion.
+
+56
+00:02:27,900 --> 00:02:30,118
+Even the soundtrack was synthesized from scratch in code.
+
+57
+00:02:34,040 --> 00:02:36,041
+That tiny account pulled almost 50
+
+58
+00:02:36,180 --> 00:02:38,473
+,000 views, and the repo passed 800 GitHub stars.
+
+59
+00:02:39,080 --> 00:02:41,252
+Right beside it is Ani Doodle, an open-source skill with over 3,000
+
+60
+00:02:42,660 --> 00:02:48,309
+stars, whose 77-second launch film draws watercolor balloons, isometric villages, and animated koi fish, stroke
+
+61
+00:02:48,480 --> 00:02:49,491
+by stroke, and 32
+
+62
+00:02:49,540 --> 00:02:51,158
+styles, with every sound coded too.
+
+63
+00:02:51,720 --> 00:02:55,101
+And Crimson Loom packs a 90-second 3D dragon battle into a single web
+
+64
+00:02:56,080 --> 00:02:57,618
+file using pure three.js,
+
+65
+00:02:57,740 --> 00:03:00,606
+running live at 60 frames a second with synthesized sound.
+
+66
+00:03:00,880 --> 00:03:03,096
+Now look at what's happening on tiny X accounts, because
+
+67
+00:03:03,480 --> 00:03:05,345
+the outlier ratios are unreal.
+
+68
+00:03:05,420 --> 00:03:06,180
+On December 11th, an
+
+69
+00:03:06,440 --> 00:03:12,923
+OpenAI employee with under 2,500 followers fed GPT 6.3 Astra a clip of Lionel Messi's goal against Egypt, and got a full broadcast breakdown
+
+70
+00:03:14,380 --> 00:03:19,420
+in 30 minutes, complete with player tracking circles, arrows, voiceover, and an original piano score.
+
+71
+00:03:19,480 --> 00:03:22,880
+That post exploded to 3.2 million views, and almost 19,000 likes.
+
+72
+00:03:23,780 --> 00:03:24,333
+The catch?
+
+73
+00:03:24,400 --> 00:03:26,102
+Football fans flooded the replies, with the
+
+74
+00:03:26,160 --> 00:03:27,894
+top comment saying none of what it said made any
+
+75
+00:03:27,960 --> 00:03:30,892
+sense, and another pointing out arrows drawn for runs that never happened.
+
+76
+00:03:31,220 --> 00:03:31,787
+Back in October, another
+
+77
+00:03:32,340 --> 00:03:33,808
+tiny account with just 2
+
+78
+00:03:33,848 --> 00:03:36,102
+,200 followers rebuilt an 11-minute Kurzgesagt-style explainer
+
+79
+00:03:36,540 --> 00:03:39,872
+in pure code using Claude Opus 5.5 and Hyperframes.
+
+80
+00:03:39,960 --> 00:03:42,824
+Kurzgesagt spends around 1,200 hours and 50 animators on a
+
+81
+00:03:43,100 --> 00:03:45,509
+video, while this builder claimed 2 hours and under
+
+82
+00:03:45,560 --> 00:03:48,294
+$50, pulling 366,000 views.
+
+83
+00:03:48,340 --> 00:03:51,408
+Replies immediately hit back, saying the animation was never where the 1,200 hours
+
+84
+00:03:51,740 --> 00:03:52,817
+went, it's the research and the script.
+
+85
+00:03:53,220 --> 00:03:58,725
+Even back in September, an account with under 2,000 followers posted a 40-second product showreel from one Claude prompt, wrote
+
+86
+00:03:58,980 --> 00:04:00,321
+that motion designers are cooked, and
+
+87
+00:04:00,380 --> 00:04:01,802
+passed 111,000 views.
+
+88
+00:04:02,140 --> 00:04:05,016
+And the exact same explosion is happening on small YouTube channels.
+
+89
+00:04:05,680 --> 00:04:07,903
+In October, a tiny channel called DeFourf, with just
+
+90
+00:04:08,120 --> 00:04:09,401
+over 2,000 subscribers and a
+
+91
+00:04:09,740 --> 00:04:11,051
+median of 1,600 views,
+
+92
+00:04:11,100 --> 00:04:12,383
+uploaded one test, having
+
+93
+00:04:12,720 --> 00:04:18,662
+Claude Opus 5.5 code the exact same rap music video at every effort setting, from low to max and ultra code.
+
+94
+00:04:18,840 --> 00:04:20,883
+That single video exploded to 527,000
+
+95
+00:04:21,820 --> 00:04:23,574
+views, over 300 times his normal channel numbers.
+
+96
+00:04:24,760 --> 00:04:27,457
+Reach Mora, whose normal uploads sit around 10,000 views, tried
+
+97
+00:04:27,520 --> 00:04:30,503
+making a viral animated video using only Claude Code skills with
+
+98
+00:04:30,560 --> 00:04:32,419
+no Blender and no CapCut, and jumped past
+
+99
+00:04:32,540 --> 00:04:34,064
+1.1 million views.
+
+100
+00:04:34,120 --> 00:04:36,618
+The wealthy AI had a channel median of 645 views
+
+101
+00:04:37,000 --> 00:04:39,673
+and hit 202,000 views with a Code Bill 3D animation.
+
+102
+00:04:40,040 --> 00:04:43,111
+And a Japanese creator with 3,000 subscribers and under 500
+
+103
+00:04:43,160 --> 00:04:44,811
+median views jumped to 200,000
+
+104
+00:04:44,860 --> 00:04:47,999
+views, showing a full Opus 5.5 and Remotion editing workflow, over
+
+105
+00:04:48,080 --> 00:04:49,382
+400 times normal.
+
+106
+00:04:49,440 --> 00:04:50,339
+Even on TikTok, simple
+
+107
+00:04:50,700 --> 00:04:53,970
+Claude Code animation clips are crossing 1.5 to 2 million views.
+
+108
+00:04:54,020 --> 00:04:57,676
+I dug through hundreds of viral posts and small channels so you don't have
+
+109
+00:04:57,720 --> 00:05:00,262
+to, so if that saved you a weekend, hit like and subscribe.
+
+110
+00:05:00,600 --> 00:05:04,107
+And just when everyone thought Pure Code meant calling Blender or React, Alibaba
+
+111
+00:05:04,880 --> 00:05:06,781
+dropped something weirder on December 10th.
+
+112
+00:05:06,840 --> 00:05:08,209
+It's called QNSVG, and
+
+113
+00:05:08,600 --> 00:05:12,364
+its announcement hit over 600,000 views and 3,000 GitHub stars in 3 days.
+
+114
+00:05:13,220 --> 00:05:15,371
+Instead of generating pixels or separate audio tracks,
+
+115
+00:05:15,640 --> 00:05:17,822
+QNSVG puts the image, the animation, the
+
+116
+00:05:17,880 --> 00:05:20,411
+text, and even the human voice inside one plain vector file.
+
+117
+00:05:21,200 --> 00:05:24,280
+Shapes live as vector paths, motion lives as transforms, and sound
+
+118
+00:05:24,420 --> 00:05:25,901
+is stored as cosine math coefficients
+
+119
+00:05:26,080 --> 00:05:28,904
+that a tiny browser script turns straight back into live audio.
+
+120
+00:05:29,040 --> 00:05:31,607
+This entire clip with voice and subtitles came from one vector file.
+
+121
+00:05:35,920 --> 00:05:39,360
+The big catch is that right now, it's only a research paper in a demo gallery,
+
+122
+00:05:39,440 --> 00:05:41,862
+with no open weights or public tool you can run yourself yet.
+
+123
+00:05:41,920 --> 00:05:42,910
+Now for the reality check,
+
+124
+00:05:43,320 --> 00:05:45,905
+because plenty of viral code videos aren't what the headlines claim.
+
+125
+00:05:46,520 --> 00:05:49,348
+First, that viral Pure Code anime short called The Moss Keeper, social posts
+
+126
+00:05:50,620 --> 00:05:52,945
+spread it as a one-file web animation, and its
+
+127
+00:05:53,000 --> 00:05:55,407
+GitHub repo really does hold a single index file.
+
+128
+00:05:55,780 --> 00:05:57,377
+Except that file is 48
+
+129
+00:05:57,420 --> 00:05:59,877
+megabytes, and the creator's own readme spells out why.
+
+130
+00:06:00,380 --> 00:06:03,285
+The animated film is embedded inside the page as a base64 video
+
+131
+00:06:03,840 --> 00:06:06,171
+file, with only the player and film grain coded on top.
+
+132
+00:06:06,840 --> 00:06:09,918
+Second, the single most viewed Opus 5.5 video on X,
+
+133
+00:06:09,980 --> 00:06:12,637
+with over 20 million views and replies from Elon Musk,
+
+134
+00:06:12,700 --> 00:06:13,624
+wasn't Pure Code either.
+
+135
+00:06:13,960 --> 00:06:16,572
+The poster openly wrote he gave Opus Mid Journey, a mood
+
+136
+00:06:16,640 --> 00:06:18,178
+board, and 12 hours overnight.
+
+137
+00:06:18,218 --> 00:06:21,211
+Even OpenAI's 18 million view launch film used 30
+
+138
+00:06:21,251 --> 00:06:23,189
+million tokens over 5.5 hours, and
+
+139
+00:06:23,660 --> 00:06:27,285
+still used OpenAI's creative team for a car shot in their own music catalog.
+
+140
+00:06:27,340 --> 00:06:28,977
+And Tivarv published his real bill.
+
+141
+00:06:29,017 --> 00:06:33,108
+His low-effort music video took 42 minutes and about $3 in API tokens, while
+
+142
+00:06:33,148 --> 00:06:36,451
+his max effort run took almost 3 hours and $49.
+
+143
+00:06:36,491 --> 00:06:39,165
+Another builder who coded a Pure JavaScript History of Humanity
+
+144
+00:06:39,205 --> 00:06:40,205
+spent 3 hours and
+
+145
+00:06:40,260 --> 00:06:41,584
+about $60 in tokens.
+
+146
+00:06:41,624 --> 00:06:43,891
+So why are tiny accounts pulling massive numbers with code
+
+147
+00:06:44,660 --> 00:06:46,686
+videos when regular AI clips get ignored?
+
+148
+00:06:47,080 --> 00:06:47,690
+Three reasons.
+
+149
+00:06:48,000 --> 00:06:49,869
+Every tool behind these hits is free
+
+150
+00:06:49,909 --> 00:06:52,572
+and open source, led by hyperframes with over 100
+
+151
+00:06:52,780 --> 00:06:55,360
+,000 GitHub stars, remotion skills, Ani Doodle, and make-the-film.
+
+152
+00:06:56,720 --> 00:06:58,445
+Second, code videos have a built-in hook.
+
+153
+00:06:58,760 --> 00:07:00,740
+A clear challenge, a real receipt, and a
+
+154
+00:07:00,800 --> 00:07:02,567
+skill file viewers actually want to try.
+
+155
+00:07:03,040 --> 00:07:06,554
+And third, unlike pixel generators, you can edit one line of code instead of
+
+156
+00:07:06,740 --> 00:07:07,666
+re-rolling another render.
+
+157
+00:07:08,020 --> 00:07:10,124
+So which side wins the future of AI video?
+
+158
+00:07:10,180 --> 00:07:12,498
+Pixel generators like Sora and Seedance?
+
+159
+00:07:12,560 --> 00:07:14,489
+Or AI agents writing pure code?
+
+160
+00:07:14,620 --> 00:07:15,071
+Tell me in the comments.
+
+161
+00:07:15,600 --> 00:07:17,634
+And if you want to see what these models code next, subscribe
+
+162
+00:07:18,180 --> 00:07:20,404
+and hit like for more videos like this.

@@ -1,0 +1,1140 @@
+{
+ "language": "en",
+ "model": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 4.26,
+   "en": "OpenAI launched GPT 6.3 Astra on December 11th with this film, and",
+   "zh": "OpenAI 在12月11日推出了GPT 6.3 Astra，",
+   "i": 0
+  },
+  {
+   "start": 4.28,
+   "end": 5.24,
+   "en": "it pulled over 18",
+   "zh": "伴随着这部影片，",
+   "i": 1
+  },
+  {
+   "start": 5.26,
+   "end": 7.18,
+   "en": "million views in just two days.",
+   "zh": "两天内观看量突破1800万。",
+   "i": 2
+  },
+  {
+   "start": 7.42,
+   "end": 9.96,
+   "en": "It was not made with Sora or any video generator.",
+   "zh": "它不是用Sora或任何视频生成器制作的。",
+   "i": 3
+  },
+  {
+   "start": 10.12,
+   "end": 13.06,
+   "en": "The model wrote pure code to build and render the whole thing itself.",
+   "zh": "该模型自行编写纯代码来构建并渲染整个内容。",
+   "i": 4
+  },
+  {
+   "start": 13.26,
+   "end": 15.7,
+   "en": "And it's not just billion-dollar labs pulling these numbers.",
+   "zh": "而且这可不只是十亿美元级的实验室才拿得出这种数据。",
+   "i": 5
+  },
+  {
+   "start": 15.92,
+   "end": 18.82,
+   "en": "Right now, tiny accounts on X and YouTube with around 2,000",
+   "zh": "现在，X和YouTube上的小号账号，",
+   "i": 6
+  },
+  {
+   "start": 18.84,
+   "end": 21.72,
+   "en": "followers are getting hundreds of thousands and even millions",
+   "zh": "粉丝量约2000，仅靠纯代码撰写的视频，",
+   "i": 7
+  },
+  {
+   "start": 21.74,
+   "end": 24.06,
+   "en": "of views from videos written purely in code.",
+   "zh": "就能获得数十万甚至上百万的播放量。",
+   "i": 8
+  },
+  {
+   "start": 24.2,
+   "end": 28.32,
+   "en": "So I went through hundreds of viral posts, GitHub repos, and small channels to",
+   "zh": "于是我翻看了数百个爆火帖子、GitHub项目和小型频道，",
+   "i": 9
+  },
+  {
+   "start": 28.34,
+   "end": 30.7,
+   "en": "find the wildest code-only AI videos, why",
+   "zh": "找到了最疯狂的纯代码AI视频，",
+   "i": 10
+  },
+  {
+   "start": 30.72,
+   "end": 35.66,
+   "en": "tiny accounts are blowing up with them, and which viral clips are hiding a catch, including one famous",
+   "zh": "探究了为何这些小号账号会突然爆红，以及哪些爆火片段背后藏着陷阱，",
+   "i": 11
+  },
+  {
+   "start": 35.68,
+   "end": 37.78,
+   "en": "pure code anime short that was actually hiding",
+   "zh": "比如一个著名的纯代码动漫短片，",
+   "i": 12
+  },
+  {
+   "start": 37.8,
+   "end": 40.38,
+   "en": "a 48 megabyte video inside the file.",
+   "zh": "实际上文件里藏着一个48兆的视频。",
+   "i": 13
+  },
+  {
+   "start": 40.56,
+   "end": 43.12,
+   "en": "Let's start with why code is suddenly beating video",
+   "zh": "我们先来看看为什么代码现在正在超越视频生成工具，",
+   "i": 14
+  },
+  {
+   "start": 43.14,
+   "end": 44.34,
+   "en": "generators on social feeds.",
+   "zh": "在社交平台上大放异彩。",
+   "i": 15
+  },
+  {
+   "start": 44.54,
+   "end": 48.9,
+   "en": "A pixel generator like Sora or Seedance guesses every frame from scratch, so faces",
+   "zh": "像 Sora 或 Seedance 这样的像素生成器会从头开始猜测每一帧，",
+   "i": 16
+  },
+  {
+   "start": 48.92,
+   "end": 50.62,
+   "en": "morph, text scrambles, and",
+   "zh": "因此人脸会变形，文字会乱序，",
+   "i": 17
+  },
+  {
+   "start": 50.64,
+   "end": 53.56,
+   "en": "you can't edit a single detail without re-rolling the whole shot.",
+   "zh": "你无法编辑任何一个细节而不需要重新生成整个画面。",
+   "i": 18
+  },
+  {
+   "start": 53.7,
+   "end": 58.82,
+   "en": "When an AI writes code instead, it builds the actual scene, the camera, the typography, and",
+   "zh": "当AI编写代码时，它会构建实际的场景、摄像机、字体设计，",
+   "i": 19
+  },
+  {
+   "start": 58.84,
+   "end": 59.82,
+   "en": "even the music, so",
+   "zh": "甚至音乐，",
+   "i": 20
+  },
+  {
+   "start": 59.84,
+   "end": 61.7,
+   "en": "every frame is sharp and repeatable.",
+   "zh": "因此每一帧都清晰且可重复。",
+   "i": 21
+  },
+  {
+   "start": 61.88,
+   "end": 63.02,
+   "en": "That's how OpenAI's launch",
+   "zh": "正是这样，",
+   "i": 22
+  },
+  {
+   "start": 63.04,
+   "end": 64.92,
+   "en": "film rocked up 18 million views on",
+   "zh": "OpenAI的启动影片在X上获得了1800万次观看，",
+   "i": 23
+  },
+  {
+   "start": 64.94,
+   "end": 67.26,
+   "en": "X and over a million more on YouTube in two days.",
+   "zh": "两天内YouTube上的观看量也突破了100万。",
+   "i": 24
+  },
+  {
+   "start": 67.5,
+   "end": 70.44,
+   "en": "One OpenAI engineer ran almost the entire first cut out of",
+   "zh": "一位OpenAI工程师使用Python进行界面图形处理，",
+   "i": 25
+  },
+  {
+   "start": 70.46,
+   "end": 72.38,
+   "en": "a single codex thread, using Python for",
+   "zh": "用Blender脚本构建3D世界，",
+   "i": 26
+  },
+  {
+   "start": 72.4,
+   "end": 74.74,
+   "en": "the interface graphics and Blender scripts for the 3D worlds.",
+   "zh": "几乎完成了单个codex线程的首个剪辑版本。",
+   "i": 27
+  },
+  {
+   "start": 74.94,
+   "end": 75.88,
+   "en": "That same day, Peter",
+   "zh": "同一天，",
+   "i": 28
+  },
+  {
+   "start": 75.9,
+   "end": 77.28,
+   "en": "Gossef posted this clip of",
+   "zh": "Peter Gossef 发布了这段视频：",
+   "i": 29
+  },
+  {
+   "start": 77.3,
+   "end": 82.66,
+   "en": "Apple's Craig Federighi leaping through Apple Park, rebuilt by Astra in pure C++ code, and it passed",
+   "zh": "Apple 的 Craig Federighi 跳跃穿过由 Astra 用纯 C++ 代码重建的 Apple Park，",
+   "i": 30
+  },
+  {
+   "start": 82.68,
+   "end": 83.84,
+   "en": "half a million views.",
+   "zh": "视频播放量突破五十万。",
+   "i": 31
+  },
+  {
+   "start": 83.98,
+   "end": 85.8,
+   "en": "When someone in the replies questioned it, he joked",
+   "zh": "当有人在评论里质疑时，他开玩笑回应说：",
+   "i": 32
+  },
+  {
+   "start": 85.82,
+   "end": 87.24,
+   "en": "back, you got me, it's fake.",
+   "zh": "“你抓到我了，这是假的。",
+   "i": 33
+  },
+  {
+   "start": 87.4,
+   "end": 88.8,
+   "en": "I wrote this C++ by hand.",
+   "zh": "这段C++是我亲手写的。",
+   "i": 34
+  },
+  {
+   "start": 88.92,
+   "end": 90.32,
+   "en": "And that wasn't even a one-off stunt.",
+   "zh": "那根本不是一次偶然的尝试。",
+   "i": 35
+  },
+  {
+   "start": 90.58,
+   "end": 95.18,
+   "en": "Peter open sourced an entire library called C++ 3D Styles with 630",
+   "zh": "彼得开源了一个名为C++ 3D Styles的完整库，",
+   "i": 36
+  },
+  {
+   "start": 95.2,
+   "end": 98.1,
+   "en": "animation looks and 15 full short films, totaling",
+   "zh": "包含630种动画风格和15部完整短片，",
+   "i": 37
+  },
+  {
+   "start": 98.12,
+   "end": 100.72,
+   "en": "over 23 minutes of pure C++ cinema.",
+   "zh": "总计超过23分钟的纯C++电影。",
+   "i": 38
+  },
+  {
+   "start": 100.96,
+   "end": 103.68,
+   "en": "One film follows a black dog chasing a red ball right out",
+   "zh": "一部电影描绘了一只黑狗追逐一个红球，",
+   "i": 39
+  },
+  {
+   "start": 103.7,
+   "end": 106.68,
+   "en": "of a classical oil painting and into a medieval tapestry, all",
+   "zh": "从一幅古典油画中冲出，跃入中世纪挂毯，",
+   "i": 40
+  },
+  {
+   "start": 106.7,
+   "end": 108.2,
+   "en": "rendered directly by code.",
+   "zh": "全程由代码直接渲染。",
+   "i": 41
+  },
+  {
+   "start": 108.36,
+   "end": 111.36,
+   "en": "Another follows a conductor trying to hold an orchestra together while someone",
+   "zh": "另一部讲述一位指挥家努力让乐团保持统一，",
+   "i": 42
+  },
+  {
+   "start": 111.38,
+   "end": 113.78,
+   "en": "in the crowd unwraps a loud candy, with the",
+   "zh": "而人群中有人正拆开一包吵闹的糖果，",
+   "i": 43
+  },
+  {
+   "start": 113.8,
+   "end": 115.56,
+   "en": "score synthesized in the same program.",
+   "zh": "乐谱则由同一软件生成。",
+   "i": 44
+  },
+  {
+   "start": 115.78,
+   "end": 118.88,
+   "en": "Because the whole shot lives in code, you can tweak one timing number and",
+   "zh": "因为整个镜头都存在于代码中，你只需调整一个时间数值，",
+   "i": 45
+  },
+  {
+   "start": 118.9,
+   "end": 121.76,
+   "en": "re-render the exact camera move without losing the character.",
+   "zh": "就能重新渲染完全相同的镜头运动，且不丢失原有风格。",
+   "i": 46
+  },
+  {
+   "start": 122.0,
+   "end": 123.5,
+   "en": "Then came the zero-asset",
+   "zh": "接着是零资产短片，",
+   "i": 47
+  },
+  {
+   "start": 123.52,
+   "end": 128.58,
+   "en": "short films, where not a single image, 3D model, or audio file exists anywhere on disc.",
+   "zh": "其中没有任何一张图片、3D模型或音频文件存在于任何磁盘中。",
+   "i": 48
+  },
+  {
+   "start": 128.78,
+   "end": 129.88,
+   "en": "On November 30th, a",
+   "zh": "11月30日，",
+   "i": 49
+  },
+  {
+   "start": 129.9,
+   "end": 134.38,
+   "en": "builder with only 1,700 followers posted a 32-second film made by Claude Fable",
+   "zh": "一位仅有1700名粉丝的创作者使用名为Make the Film的免费57行技能，",
+   "i": 50
+  },
+  {
+   "start": 134.4,
+   "end": 137.92,
+   "en": "5.2 using a free 57-line skill called Make the Film.",
+   "zh": "由Claude Fable 5.2制作了一段32秒的影片。",
+   "i": 51
+  },
+  {
+   "start": 138.1,
+   "end": 142.68,
+   "en": "It jumps from Sumi Inc to 16-bit pixel art, 3D voxels, claymation, a canyon",
+   "zh": "它从Sumi Inc直接跳转到16位像素艺术、3D体素、黏土动画、峡谷瀑布，",
+   "i": 52
+  },
+  {
+   "start": 142.7,
+   "end": 144.0,
+   "en": "waterfall, and a golden",
+   "zh": "以及一条金色龙，",
+   "i": 53
+  },
+  {
+   "start": 144.02,
+   "end": 147.68,
+   "en": "dragon with zero video models, zero blender, and zero remotion.",
+   "zh": "全程零视频模型、零Blender、零Remotion。",
+   "i": 54
+  },
+  {
+   "start": 147.9,
+   "end": 150.72,
+   "en": "Even the soundtrack was synthesized from scratch in code.",
+   "zh": "连配乐也完全是用代码从零合成的。",
+   "i": 55
+  },
+  {
+   "start": 154.04,
+   "end": 156.16,
+   "en": "That tiny account pulled almost 50",
+   "zh": "这个小账号吸引了接近5万次观看，",
+   "i": 56
+  },
+  {
+   "start": 156.18,
+   "end": 159.06,
+   "en": ",000 views, and the repo passed 800 GitHub stars.",
+   "zh": "仓库也超过了800颗GitHub星标。",
+   "i": 57
+  },
+  {
+   "start": 159.08,
+   "end": 162.64,
+   "en": "Right beside it is Ani Doodle, an open-source skill with over 3,000",
+   "zh": "它旁边是 Ani Doodle，一个开源工具，",
+   "i": 58
+  },
+  {
+   "start": 162.66,
+   "end": 168.46,
+   "en": "stars, whose 77-second launch film draws watercolor balloons, isometric villages, and animated koi fish, stroke",
+   "zh": "拥有超过3000颗星，其77秒启动影片逐笔绘制水彩气球、等距村庄和动态锦鲤，",
+   "i": 59
+  },
+  {
+   "start": 168.48,
+   "end": 169.52,
+   "en": "by stroke, and 32",
+   "zh": "共32种风格，",
+   "i": 60
+  },
+  {
+   "start": 169.54,
+   "end": 171.5,
+   "en": "styles, with every sound coded too.",
+   "zh": "每一声音效都已编码实现。",
+   "i": 61
+  },
+  {
+   "start": 171.72,
+   "end": 176.06,
+   "en": "And Crimson Loom packs a 90-second 3D dragon battle into a single web",
+   "zh": "Crimson Loom 将一场90秒的3D龙战打包进单个网页文件，",
+   "i": 62
+  },
+  {
+   "start": 176.08,
+   "end": 177.72,
+   "en": "file using pure three.js,",
+   "zh": "纯用 three.js 实现，",
+   "i": 63
+  },
+  {
+   "start": 177.74,
+   "end": 180.66,
+   "en": "running live at 60 frames a second with synthesized sound.",
+   "zh": "实时以60帧每秒运行，并搭配合成音效。",
+   "i": 64
+  },
+  {
+   "start": 180.88,
+   "end": 183.46,
+   "en": "Now look at what's happening on tiny X accounts, because",
+   "zh": "现在看看 tiny X 账号上发生了什么，",
+   "i": 65
+  },
+  {
+   "start": 183.48,
+   "end": 185.18,
+   "en": "the outlier ratios are unreal.",
+   "zh": "因为异常比率简直不可思议。",
+   "i": 66
+  },
+  {
+   "start": 185.42,
+   "end": 186.42,
+   "en": "On December 11th, an",
+   "zh": "12月11日，",
+   "i": 67
+  },
+  {
+   "start": 186.44,
+   "end": 194.36,
+   "en": "OpenAI employee with under 2,500 followers fed GPT 6.3 Astra a clip of Lionel Messi's goal against Egypt, and got a full broadcast breakdown",
+   "zh": "一位拥有少于2500名粉丝的OpenAI员工上传了Lionel Messi对阵埃及队的进球视频给GPT 6.3 Astra，",
+   "i": 68
+  },
+  {
+   "start": 194.38,
+   "end": 199.34,
+   "en": "in 30 minutes, complete with player tracking circles, arrows, voiceover, and an original piano score.",
+   "zh": "30分钟内获得了包含球员追踪圈、箭头、旁白以及原创钢琴乐谱的完整赛事回放分析。",
+   "i": 69
+  },
+  {
+   "start": 199.48,
+   "end": 203.54,
+   "en": "That post exploded to 3.2 million views, and almost 19,000 likes.",
+   "zh": "那条帖子播放量达到320万，点赞数接近1.9万。",
+   "i": 70
+  },
+  {
+   "start": 203.78,
+   "end": 204.22,
+   "en": "The catch?",
+   "zh": "问题在于？",
+   "i": 71
+  },
+  {
+   "start": 204.4,
+   "end": 206.14,
+   "en": "Football fans flooded the replies, with the",
+   "zh": "足球迷们在评论区疯狂留言，",
+   "i": 72
+  },
+  {
+   "start": 206.16,
+   "end": 207.94,
+   "en": "top comment saying none of what it said made any",
+   "zh": "最高赞评论说内容完全说不通，",
+   "i": 73
+  },
+  {
+   "start": 207.96,
+   "end": 211.04,
+   "en": "sense, and another pointing out arrows drawn for runs that never happened.",
+   "zh": "另一条则指出画出了从未发生过的进攻路线。",
+   "i": 74
+  },
+  {
+   "start": 211.22,
+   "end": 212.32,
+   "en": "Back in October, another",
+   "zh": "十月时，",
+   "i": 75
+  },
+  {
+   "start": 212.34,
+   "end": 213.34,
+   "en": "tiny account with just 2",
+   "zh": "一个仅有2200名粉丝的极小账号，",
+   "i": 76
+  },
+  {
+   "start": 213.36,
+   "end": 216.52,
+   "en": ",200 followers rebuilt an 11-minute Kurzgesagt-style explainer",
+   "zh": "用Claude Opus 5.5和Hyperframes，",
+   "i": 77
+  },
+  {
+   "start": 216.54,
+   "end": 219.72,
+   "en": "in pure code using Claude Opus 5.5 and Hyperframes.",
+   "zh": "纯代码重建了一段11分钟的Kurzgesagt风格解说视频。",
+   "i": 78
+  },
+  {
+   "start": 219.96,
+   "end": 223.08,
+   "en": "Kurzgesagt spends around 1,200 hours and 50 animators on a",
+   "zh": "Kurzgesagt 制作一个视频耗时约1200小时，",
+   "i": 79
+  },
+  {
+   "start": 223.1,
+   "end": 225.54,
+   "en": "video, while this builder claimed 2 hours and under",
+   "zh": "动用了50名动画师，而这位创作者仅用2小时，",
+   "i": 80
+  },
+  {
+   "start": 225.56,
+   "end": 228.14,
+   "en": "$50, pulling 366,000 views.",
+   "zh": "花费不足50美元，获得了36.6万次观看。",
+   "i": 81
+  },
+  {
+   "start": 228.34,
+   "end": 231.72,
+   "en": "Replies immediately hit back, saying the animation was never where the 1,200 hours",
+   "zh": "回复立即回击，说那1200小时从来不在动画上，",
+   "i": 82
+  },
+  {
+   "start": 231.74,
+   "end": 233.2,
+   "en": "went, it's the research and the script.",
+   "zh": "那是研究和剧本的功夫。",
+   "i": 83
+  },
+  {
+   "start": 233.22,
+   "end": 238.96,
+   "en": "Even back in September, an account with under 2,000 followers posted a 40-second product showreel from one Claude prompt, wrote",
+   "zh": "即使早在九月份，一个仅有两千多粉丝的账号，发布了一段由单个Claude提示生成的40秒产品预告片，",
+   "i": 84
+  },
+  {
+   "start": 238.98,
+   "end": 240.36,
+   "en": "that motion designers are cooked, and",
+   "zh": "写道“动效设计师已经凉了”，",
+   "i": 85
+  },
+  {
+   "start": 240.38,
+   "end": 241.98,
+   "en": "passed 111,000 views.",
+   "zh": "并获得了11.1万次观看。",
+   "i": 86
+  },
+  {
+   "start": 242.14,
+   "end": 245.5,
+   "en": "And the exact same explosion is happening on small YouTube channels.",
+   "zh": "同样的爆炸现象正在小规模的YouTube频道上发生。",
+   "i": 87
+  },
+  {
+   "start": 245.68,
+   "end": 248.1,
+   "en": "In October, a tiny channel called DeFourf, with just",
+   "zh": "十月，一个名为DeFourf的小小频道，",
+   "i": 88
+  },
+  {
+   "start": 248.12,
+   "end": 249.72,
+   "en": "over 2,000 subscribers and a",
+   "zh": "拥有超过2000名订阅者，",
+   "i": 89
+  },
+  {
+   "start": 249.74,
+   "end": 251.02,
+   "en": "median of 1,600 views,",
+   "zh": "平均观看量为1600次，",
+   "i": 90
+  },
+  {
+   "start": 251.1,
+   "end": 252.7,
+   "en": "uploaded one test, having",
+   "zh": "上传了一段测试视频，",
+   "i": 91
+  },
+  {
+   "start": 252.72,
+   "end": 258.82,
+   "en": "Claude Opus 5.5 code the exact same rap music video at every effort setting, from low to max and ultra code.",
+   "zh": "使用Claude Opus 5.5代码在每种设置下——从低到最高到超限——都生成了完全相同的说唱音乐视频。",
+   "i": 92
+  },
+  {
+   "start": 258.84,
+   "end": 261.8,
+   "en": "That single video exploded to 527,000",
+   "zh": "这个视频的观看量飙升到52.7万，",
+   "i": 93
+  },
+  {
+   "start": 261.82,
+   "end": 264.5,
+   "en": "views, over 300 times his normal channel numbers.",
+   "zh": "是他平时频道观看量的300多倍。",
+   "i": 94
+  },
+  {
+   "start": 264.76,
+   "end": 267.5,
+   "en": "Reach Mora, whose normal uploads sit around 10,000 views, tried",
+   "zh": "Reach Mora，他的普通视频播放量约在1万次左右，",
+   "i": 95
+  },
+  {
+   "start": 267.52,
+   "end": 270.54,
+   "en": "making a viral animated video using only Claude Code skills with",
+   "zh": "曾尝试仅用Claude Code技能制作一个爆款动画视频，",
+   "i": 96
+  },
+  {
+   "start": 270.56,
+   "end": 272.52,
+   "en": "no Blender and no CapCut, and jumped past",
+   "zh": "且没有使用Blender和CapCut，",
+   "i": 97
+  },
+  {
+   "start": 272.54,
+   "end": 273.9,
+   "en": "1.1 million views.",
+   "zh": "最终播放量突破110万次。",
+   "i": 98
+  },
+  {
+   "start": 274.12,
+   "end": 276.98,
+   "en": "The wealthy AI had a channel median of 645 views",
+   "zh": "The Wealthy AI 这个频道平均观看量为 645，",
+   "i": 99
+  },
+  {
+   "start": 277.0,
+   "end": 280.02,
+   "en": "and hit 202,000 views with a Code Bill 3D animation.",
+   "zh": "通过 Code Bill 3D 动画突破了 20 万观看量。",
+   "i": 100
+  },
+  {
+   "start": 280.04,
+   "end": 283.14,
+   "en": "And a Japanese creator with 3,000 subscribers and under 500",
+   "zh": "一位拥有3000名订阅者、平均观看量不足500的日本创作者，",
+   "i": 101
+  },
+  {
+   "start": 283.16,
+   "end": 284.84,
+   "en": "median views jumped to 200,000",
+   "zh": "其视频观看量突然飙升至20万，",
+   "i": 102
+  },
+  {
+   "start": 284.86,
+   "end": 288.06,
+   "en": "views, showing a full Opus 5.5 and Remotion editing workflow, over",
+   "zh": "展示了完整的Opus 5.5和Remotion剪辑工作流，",
+   "i": 103
+  },
+  {
+   "start": 288.08,
+   "end": 289.18,
+   "en": "400 times normal.",
+   "zh": "观看量是常态的400倍以上。",
+   "i": 104
+  },
+  {
+   "start": 289.44,
+   "end": 290.68,
+   "en": "Even on TikTok, simple",
+   "zh": "即使在TikTok上，",
+   "i": 105
+  },
+  {
+   "start": 290.7,
+   "end": 293.84,
+   "en": "Claude Code animation clips are crossing 1.5 to 2 million views.",
+   "zh": "简单的Claude Code动画短片也已突破150万到200万播放量。",
+   "i": 106
+  },
+  {
+   "start": 294.02,
+   "end": 297.7,
+   "en": "I dug through hundreds of viral posts and small channels so you don't have",
+   "zh": "我翻看了数百个爆火帖子和小众频道，所以你不用费心去寻找，",
+   "i": 107
+  },
+  {
+   "start": 297.72,
+   "end": 300.58,
+   "en": "to, so if that saved you a weekend, hit like and subscribe.",
+   "zh": "如果你因此省下了一个周末，别忘了点个赞和订阅。",
+   "i": 108
+  },
+  {
+   "start": 300.6,
+   "end": 304.86,
+   "en": "And just when everyone thought Pure Code meant calling Blender or React, Alibaba",
+   "zh": "就当所有人都以为Pure Code意味着调用Blender或React时，",
+   "i": 109
+  },
+  {
+   "start": 304.88,
+   "end": 306.72,
+   "en": "dropped something weirder on December 10th.",
+   "zh": "阿里巴巴在12月10日放出了一款更怪异的东西。",
+   "i": 110
+  },
+  {
+   "start": 306.84,
+   "end": 308.58,
+   "en": "It's called QNSVG, and",
+   "zh": "它叫QNSVG，",
+   "i": 111
+  },
+  {
+   "start": 308.6,
+   "end": 312.9,
+   "en": "its announcement hit over 600,000 views and 3,000 GitHub stars in 3 days.",
+   "zh": "发布后三天就获得了60万以上的浏览量和3000颗GitHub星标。",
+   "i": 112
+  },
+  {
+   "start": 313.22,
+   "end": 315.48,
+   "en": "Instead of generating pixels or separate audio tracks,",
+   "zh": "不像生成像素或单独的音频轨道，",
+   "i": 113
+  },
+  {
+   "start": 315.64,
+   "end": 317.86,
+   "en": "QNSVG puts the image, the animation, the",
+   "zh": "QNSVG将图像、动画、文字，",
+   "i": 114
+  },
+  {
+   "start": 317.88,
+   "end": 321.02,
+   "en": "text, and even the human voice inside one plain vector file.",
+   "zh": "甚至人类语音都整合进一个普通的矢量文件里。",
+   "i": 115
+  },
+  {
+   "start": 321.2,
+   "end": 324.4,
+   "en": "Shapes live as vector paths, motion lives as transforms, and sound",
+   "zh": "形状以向量路径的形式存在，运动以变换的形式存在，",
+   "i": 116
+  },
+  {
+   "start": 324.42,
+   "end": 326.06,
+   "en": "is stored as cosine math coefficients",
+   "zh": "声音则以余弦系数形式存储，",
+   "i": 117
+  },
+  {
+   "start": 326.08,
+   "end": 329.02,
+   "en": "that a tiny browser script turns straight back into live audio.",
+   "zh": "由一个极小的浏览器脚本直接还原为实时音频。",
+   "i": 118
+  },
+  {
+   "start": 329.04,
+   "end": 332.5,
+   "en": "This entire clip with voice and subtitles came from one vector file.",
+   "zh": "这个带配音和字幕的片段，来自一个矢量文件。",
+   "i": 119
+  },
+  {
+   "start": 335.92,
+   "end": 339.3,
+   "en": "The big catch is that right now, it's only a research paper in a demo gallery,",
+   "zh": "大问题在于，目前它只是一篇研究论文，出现在演示画廊里，",
+   "i": 120
+  },
+  {
+   "start": 339.44,
+   "end": 341.76,
+   "en": "with no open weights or public tool you can run yourself yet.",
+   "zh": "还没有开源权重或公开工具让你能自己运行。",
+   "i": 121
+  },
+  {
+   "start": 341.92,
+   "end": 343.24,
+   "en": "Now for the reality check,",
+   "zh": "现在来说点现实的，",
+   "i": 122
+  },
+  {
+   "start": 343.32,
+   "end": 346.28,
+   "en": "because plenty of viral code videos aren't what the headlines claim.",
+   "zh": "因为很多爆火的代码视频并不像标题里说的那样。",
+   "i": 123
+  },
+  {
+   "start": 346.52,
+   "end": 350.6,
+   "en": "First, that viral Pure Code anime short called The Moss Keeper, social posts",
+   "zh": "首先，那个爆火的纯代码动漫短片《The Moss Keeper》，",
+   "i": 124
+  },
+  {
+   "start": 350.62,
+   "end": 352.98,
+   "en": "spread it as a one-file web animation, and its",
+   "zh": "社交帖子将其传播为一个文件的网络动画，",
+   "i": 125
+  },
+  {
+   "start": 353.0,
+   "end": 355.76,
+   "en": "GitHub repo really does hold a single index file.",
+   "zh": "其GitHub仓库确实只包含一个索引文件。",
+   "i": 126
+  },
+  {
+   "start": 355.78,
+   "end": 357.4,
+   "en": "Except that file is 48",
+   "zh": "但这个文件有48兆字节，",
+   "i": 127
+  },
+  {
+   "start": 357.42,
+   "end": 360.16,
+   "en": "megabytes, and the creator's own readme spells out why.",
+   "zh": "创作者自己的readme文件里明确解释了原因。",
+   "i": 128
+  },
+  {
+   "start": 360.38,
+   "end": 363.82,
+   "en": "The animated film is embedded inside the page as a base64 video",
+   "zh": "动画电影以base64视频文件的形式嵌入页面中，",
+   "i": 129
+  },
+  {
+   "start": 363.84,
+   "end": 366.52,
+   "en": "file, with only the player and film grain coded on top.",
+   "zh": "仅在顶部添加了播放器和电影颗粒效果。",
+   "i": 130
+  },
+  {
+   "start": 366.84,
+   "end": 369.88,
+   "en": "Second, the single most viewed Opus 5.5 video on X,",
+   "zh": "第二，X平台上播放量最高的Opus 5.5视频，",
+   "i": 131
+  },
+  {
+   "start": 369.98,
+   "end": 372.62,
+   "en": "with over 20 million views and replies from Elon Musk,",
+   "zh": "播放量超过2000万，还收到埃隆·马斯克的回复，",
+   "i": 132
+  },
+  {
+   "start": 372.7,
+   "end": 373.74,
+   "en": "wasn't Pure Code either.",
+   "zh": "它也不是纯代码。",
+   "i": 133
+  },
+  {
+   "start": 373.96,
+   "end": 376.62,
+   "en": "The poster openly wrote he gave Opus Mid Journey, a mood",
+   "zh": "发帖人明确写道，他把Opus交给了Midjourney，",
+   "i": 134
+  },
+  {
+   "start": 376.64,
+   "end": 378.14,
+   "en": "board, and 12 hours overnight.",
+   "zh": "配了一张情绪板，熬了整整12小时。",
+   "i": 135
+  },
+  {
+   "start": 378.16,
+   "end": 381.18,
+   "en": "Even OpenAI's 18 million view launch film used 30",
+   "zh": "即使是OpenAI推出的拥有1800万观看量的首部电影，",
+   "i": 136
+  },
+  {
+   "start": 381.2,
+   "end": 383.64,
+   "en": "million tokens over 5.5 hours, and",
+   "zh": "也用了5.5小时的3000万tokens，",
+   "i": 137
+  },
+  {
+   "start": 383.66,
+   "end": 386.94,
+   "en": "still used OpenAI's creative team for a car shot in their own music catalog.",
+   "zh": "而且那个音乐库里的汽车镜头还是OpenAI自己的创意团队做的。",
+   "i": 138
+  },
+  {
+   "start": 387.34,
+   "end": 388.74,
+   "en": "And Tivarv published his real bill.",
+   "zh": "而Tivarv发布了他的真实账单。",
+   "i": 139
+  },
+  {
+   "start": 388.88,
+   "end": 393.0,
+   "en": "His low-effort music video took 42 minutes and about $3 in API tokens, while",
+   "zh": "他的低投入音乐视频耗时42分钟，花费约3美元API 费用，",
+   "i": 140
+  },
+  {
+   "start": 393.02,
+   "end": 395.96,
+   "en": "his max effort run took almost 3 hours and $49.",
+   "zh": "而全力运行则耗时近3小时，花费49美元。",
+   "i": 141
+  },
+  {
+   "start": 396.48,
+   "end": 399.18,
+   "en": "Another builder who coded a Pure JavaScript History of Humanity",
+   "zh": "另一位开发者用纯 JavaScript 编写了一部人类历史，",
+   "i": 142
+  },
+  {
+   "start": 399.2,
+   "end": 400.24,
+   "en": "spent 3 hours and",
+   "zh": "耗时3小时，",
+   "i": 143
+  },
+  {
+   "start": 400.26,
+   "end": 401.58,
+   "en": "about $60 in tokens.",
+   "zh": "大约花费了60美元的token费用。",
+   "i": 144
+  },
+  {
+   "start": 401.6,
+   "end": 404.64,
+   "en": "So why are tiny accounts pulling massive numbers with code",
+   "zh": "为什么小号的代码视频能吸引大量关注，",
+   "i": 145
+  },
+  {
+   "start": 404.66,
+   "end": 406.92,
+   "en": "videos when regular AI clips get ignored?",
+   "zh": "而普通AI视频却无人问津？",
+   "i": 146
+  },
+  {
+   "start": 407.08,
+   "end": 407.82,
+   "en": "Three reasons.",
+   "zh": "三个原因。",
+   "i": 147
+  },
+  {
+   "start": 408.0,
+   "end": 409.84,
+   "en": "Every tool behind these hits is free",
+   "zh": "每款支撑这些爆款的工具都是免费且开源的，",
+   "i": 148
+  },
+  {
+   "start": 409.86,
+   "end": 412.76,
+   "en": "and open source, led by hyperframes with over 100",
+   "zh": "由拥有超过10万颗GitHub星的hyperframes引领，",
+   "i": 149
+  },
+  {
+   "start": 412.78,
+   "end": 416.44,
+   "en": ",000 GitHub stars, remotion skills, Ani Doodle, and make-the-film.",
+   "zh": "搭配remotion技能、Ani Doodle和make-the-film。",
+   "i": 150
+  },
+  {
+   "start": 416.72,
+   "end": 418.64,
+   "en": "Second, code videos have a built-in hook.",
+   "zh": "其次，代码视频自带钩子。",
+   "i": 151
+  },
+  {
+   "start": 418.76,
+   "end": 420.78,
+   "en": "A clear challenge, a real receipt, and a",
+   "zh": "一个明确的挑战，一份真实的凭证，",
+   "i": 152
+  },
+  {
+   "start": 420.8,
+   "end": 422.7,
+   "en": "skill file viewers actually want to try.",
+   "zh": "以及观众真正想尝试的技能文件。",
+   "i": 153
+  },
+  {
+   "start": 423.04,
+   "end": 426.72,
+   "en": "And third, unlike pixel generators, you can edit one line of code instead of",
+   "zh": "第三，与像素生成器不同，你可以直接修改一行代码，",
+   "i": 154
+  },
+  {
+   "start": 426.74,
+   "end": 427.84,
+   "en": "re-rolling another render.",
+   "zh": "而不是重新渲染。",
+   "i": 155
+  },
+  {
+   "start": 428.02,
+   "end": 430.16,
+   "en": "So which side wins the future of AI video?",
+   "zh": "那么，哪一方将赢得AI视频的未来？",
+   "i": 156
+  },
+  {
+   "start": 430.18,
+   "end": 432.46,
+   "en": "Pixel generators like Sora and Seedance?",
+   "zh": "像Sora和Seedance这样的像素生成器？",
+   "i": 157
+  },
+  {
+   "start": 432.56,
+   "end": 434.46,
+   "en": "Or AI agents writing pure code?",
+   "zh": "或者AI代理编写纯代码？",
+   "i": 158
+  },
+  {
+   "start": 434.62,
+   "end": 435.32,
+   "en": "Tell me in the comments.",
+   "zh": "告诉我吧。",
+   "i": 159
+  },
+  {
+   "start": 435.6,
+   "end": 438.16,
+   "en": "And if you want to see what these models code next, subscribe",
+   "zh": "想看看这些模型接下来会怎么写代码，",
+   "i": 160
+  },
+  {
+   "start": 438.18,
+   "end": 440.02,
+   "en": "and hit like for more videos like this.",
+   "zh": "订阅并点赞，获取更多类似视频。",
+   "i": 161
+  }
+ ]
+}
