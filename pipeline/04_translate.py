@@ -101,6 +101,7 @@ ZH_FIX = [
 ]
 SENT_END = re.compile(r"[.?!][\"')\]]*$")
 CLAUSE_END = re.compile(r"[,;:—][\"')\]]*$")
+CLAUSE_SPLIT = re.compile(r"(?<=[，；：、])")
 MAX_DUR = 7.0
 MAX_EN = 72
 MAX_ZH = 26
