@@ -47,14 +47,19 @@ BROWSER_UA = (
 LANG_BY_PLATFORM = [
     ("西班牙", "es"),
     ("葡萄牙", "pt"),
+    ("日本", "ja"),
+    ("印度", "hi"),
     ("Bilibili", "zh"),
     ("bilibili", "zh"),
+    ("德国", "de"),
 ]
 
 
 def lang_hint(platform: str) -> str:
     for key, code in LANG_BY_PLATFORM:
         if key in platform:
+            if code == "de" and "英语" in platform:
+                return "en"
             return code
     return "en"
 

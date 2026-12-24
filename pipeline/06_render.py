@@ -3,7 +3,7 @@ import subprocess
 import sys
 import time
 
-from common import WORK, OUT, FFMPEG, safe_name, ffprobe_duration, ZH_FONT, EN_FONT, VIDEO_ARGS
+from common import WORK, OUT, FFMPEG, FFPROBE, safe_name, ffprobe_duration, ZH_FONT, EN_FONT, VIDEO_ARGS
 
 ASS_HEAD_T = """[Script Info]
 ScriptType: v4.00+
@@ -24,6 +24,31 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 
 ASS_HEAD = ASS_HEAD_T.replace("{zhfont}", ZH_FONT).replace("{enfont}", EN_FONT)
+
+
+def probe_wh(path):
+    r = subprocess.run(
+        [FFPROBE, "-v", "error", "-select_streams", "v:0",
+         "-show_entries", "stream=width,height", "-of", "csv=p=0", str(path)],
+        capture_output=True, text=True,
+    )
+    try:
+        w, h = r.stdout.strip().splitlines()[0].split(",")[:2]
+        return int(w), int(h)
+    except Exception:
+        return 1920, 1080
+
+
+def ass_head(portrait):
+    """竖屏源(480x854 等)单独一套字号/边距，避免字幕被横向裁掉。"""
+    if not portrait:
+        return ASS_HEAD, ""
+    head = (ASS_HEAD_T.replace("PlayResX: 1920", "PlayResX: 1080").replace("PlayResY: 1080", "PlayResY: 1920")
+            .replace("Style: ZH,{zhfont},60,", "Style: ZH,{zhfont},72,")
+            .replace("Style: EN,{enfont},38,", "Style: EN,{enfont},46,")
+            .replace(",2,80,80,104,1", ",2,60,60,620,1")
+            .replace(",2,80,80,52,1", ",2,60,60,556,1"))
+    return head.replace("{zhfont}", ZH_FONT).replace("{enfont}", EN_FONT), "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920"
 
 
 def ass_time(t):
@@ -67,7 +92,9 @@ def main(job):
         srt_bi.append(f"{n}\n{srt_time(a)} --> {srt_time(b)}\n{z}\n{e}\n")
         srt_zh.append(f"{n}\n{srt_time(a)} --> {srt_time(b)}\n{z}\n")
         srt_en.append(f"{n}\n{srt_time(a)} --> {srt_time(b)}\n{e}\n")
-    (d / "subs.ass").write_text(ASS_HEAD + "\n".join(ass_lines) + "\n", encoding="utf-8")
+    w, h = probe_wh(d / "source.mp4")
+    head, vprep = ass_head(h > w)
+    (d / "subs.ass").write_text(head + "\n".join(ass_lines) + "\n", encoding="utf-8")
     (d / "subs_zh_en.srt").write_text("\n".join(srt_bi), encoding="utf-8")
     (d / "subs_zh.srt").write_text("\n".join(srt_zh), encoding="utf-8")
     (d / "subs_en.srt").write_text("\n".join(srt_en), encoding="utf-8")
@@ -75,13 +102,14 @@ def main(job):
     OUT.mkdir(exist_ok=True)
     final = OUT / f"{job['idx']:02d}_{safe_name(job['title'])}.mp4"
     t0 = time.time()
+    vf = (vprep + "," if vprep else "") + "ass=subs.ass"
     if zh["language"] == "zh":
         cmd = [FFMPEG, "-hide_banner", "-loglevel", "error", "-y", "-i", "source.mp4",
-               "-vf", "ass=subs.ass", *VIDEO_ARGS,
+               "-vf", vf, *VIDEO_ARGS,
                "-c:a", "copy", "-movflags", "+faststart", str(final)]
     else:
         cmd = [FFMPEG, "-hide_banner", "-loglevel", "error", "-y", "-i", "source.mp4", "-i", "dub.wav",
-               "-filter_complex", "[0:v]ass=subs.ass[v]", "-map", "[v]", "-map", "1:a:0",
+               "-filter_complex", f"[0:v]{vf}[v]", "-map", "[v]", "-map", "1:a:0",
                *VIDEO_ARGS,
                "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-ac", "2", "-shortest", "-movflags", "+faststart", str(final)]
     r = subprocess.run(cmd, cwd=str(d))

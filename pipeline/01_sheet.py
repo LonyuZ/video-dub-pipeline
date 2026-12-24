@@ -26,8 +26,13 @@ def main():
         url = (r.get("视频链接") or "").strip()
         if not url:
             continue
-        m = re.search(r"[?&]v=([\w-]+)", url) or re.search(r"(BV[0-9A-Za-z]+)", url)
+        m = re.search(r"[?&]v=([\w-]+)", url) or re.search(r"/embed/([\w-]+)", url) or re.search(r"(BV[0-9A-Za-z]+)", url)
         vid = m.group(1) if m else f"{i:02d}"
+        if "/embed/" in url and m and not vid.startswith("BV"):
+            url = f"https://www.youtube.com/watch?v={vid}"
+        if vid.startswith("BV"):
+            # 表格里是 /zh-Hant/video/ 或 /en/video/ 本地化前缀，yt-dlp 的 bilibili 提取器只认 /video/
+            url = f"https://www.bilibili.com/video/{vid}/"
         platform = (r.get("平台") or "").strip()
         jobs.append(
             {

@@ -40,6 +40,10 @@ SYS = (
 )
 SYS_EN = "You are a professional subtitle translator. Translate the given subtitle into natural, concise English for dubbing. Output only the English translation, no quotes, no notes."
 SYS_Z2E = "You are a professional subtitle translator. Translate the given Chinese subtitle into natural, concise English. Output only the English translation, no quotes, no notes."
+SYS_ANY = (
+    "你是专业的视频字幕译者。把用户给出的这句字幕翻译成自然、口语化的简体中文，适合配音朗读。"
+    "准确简洁，不增删信息；人名、产品名、模型名、数字保留原文写法；用中文标点；只输出译文，不要解释。"
+)
 
 # ASR 明显听错的专有名词，翻译前统一修正
 FIX = [
@@ -244,13 +248,33 @@ def translate_sentence(model, tok, sent, prev_en, lang):
             u["en"] = en_full
             u["src"] = en
         return units
-    # 中文源：原样保留中文，翻成英文
-    en_full = gen(model, tok, SYS_Z2E, en, min(320, int(len(en) * 2.2) + 40)).strip().strip('"')
-    units = captionize(sent, gloss_zh(polish_zh(en)))
-    for u in units:
-        u["src"] = en
-        u["en"] = en_full
-    return units
+    if lang not in ("en", "es", "pt", "zh"):
+        # 德/日/印地等其它语言：直接译中，英文行保留 ASR 原文
+        z = polish_zh(gen(model, tok, SYS_ANY, "翻译这一句：\n" + en, min(320, int(len(en) * 2.8) + 60)))
+        units = captionize(sent, gloss_zh(z))
+        for u in units:
+            u["src"] = en
+        return units
+    # 中文源：保留中文原句作字幕，翻成英文作第二行
+    en_full = polish_zh(gen(model, tok, SYS_Z2E, en, min(320, int(len(en) * 2.2) + 40))).strip().strip('"')
+    zh_orig = polish_zh(en)
+    pieces = [x for x in CLAUSE_SPLIT.split(zh_end(zh_orig)) if x.strip()] or [zh_end(zh_orig)]
+    dur = sent["end"] - sent["start"]
+    k_want = max(math.ceil(dur / MAX_DUR), math.ceil(len(en_full) / MAX_EN), math.ceil(len(zh_orig) / MAX_ZH), 1)
+    k = min(k_want, len(pieces))
+    if k <= 1:
+        return [{"start": sent["start"], "end": sent["end"], "en": en_full, "zh": zh_end(zh_orig), "src": en}]
+    zparts = merge_to_k(pieces, k)
+    ewords = en_full.split()
+    out, acc = [], 0
+    for j, zp in enumerate(zparts):
+        a = round(sent["start"] + dur * acc / len(zh_orig), 3)
+        acc += len(zp)
+        b = round(sent["start"] + dur * acc / len(zh_orig), 3) if j < len(zparts) - 1 else sent["end"]
+        i0 = round(len(ewords) * (acc - len(zp)) / len(zh_orig))
+        i1 = round(len(ewords) * acc / len(zh_orig)) if j < len(zparts) - 1 else len(ewords)
+        out.append({"start": a, "end": b, "zh": zp, "en": " ".join(ewords[i0:i1]), "src": en})
+    return out
 
 
 def main(job):
