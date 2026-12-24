@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# 大体积产物不入库
+out/
+dist/
+work/*/source*
+work/*/tts/
+work/*/check/
+work/*/dub.wav
+work/*/*.log
+work/*.mp4
+# 表格缓存快照要入库，下面两行把它捞回来
+!work/sheet.csv
+!work/jobs.json
